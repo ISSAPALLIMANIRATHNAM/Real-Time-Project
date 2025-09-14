@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>BMI Calculator</h1>
+
+    <div class="form">
+      <input type="text" id="name" placeholder="Enter your name">
+      <input type="number" id="weight" placeholder="Weight (kg)">
+      <input type="number" id="height" placeholder="Height (cm)">
+
+      <!-- Gender Selection -->
+      <div class="gender-select">
+        <label class="gender-option">
+          <input type="radio" name="gender" value="male" checked>
+          <span> Male</span>
+        </label>
+        <label class="gender-option">
+          <input type="radio" name="gender" value="female">
+          <span> Female</span>
+        </label>
+      </div>
+
+      <button onclick="calculateBMI()">Calculate</button>
+    </div>
+
+    <div id="result"></div>
+
+    <h2>BMI Trend (Last 10 Results)</h2>
+    <canvas id="bmiChart"></canvas>
+
+    <h2>History (Last 10 Results)</h2>
+    <ul id="history"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
